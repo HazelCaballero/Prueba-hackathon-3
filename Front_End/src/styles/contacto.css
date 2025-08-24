@@ -1,0 +1,164 @@
+  .bodyContacto {
+    font-family: "Roboto Slab", serif;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    z-index: 0;
+  }
+
+  .mainContacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    border-radius: 15px;
+    width: 80%;
+    margin-top: 20px;
+  }
+
+  .sectionC {
+    width: 100%;
+    z-index: 2;
+
+  }
+
+  .capaContacto {
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+  .izquierdaC {
+    width: 50%;
+    height: 90%;
+    overflow: hidden;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.4);
+    z-index: 4;
+  }
+
+  .izquierdaC img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .derechaC {
+    background-color: white;
+    width: 50%;
+    height: 90%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 16px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.4);
+  }
+
+  .derechaC h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .derechaC p {
+    margin-bottom: 20px;
+    text-align: justify;
+  }
+
+  .derechaC input {
+    height: 100px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 15px;
+    resize: none;
+    border: 1px solid #ccc;
+  }
+
+  .derechaC button {
+    margin-right: 10px;
+  }
+
+  .botones {
+    justify-content: center;
+    display: flex;
+  }
+
+  .sectionC input{
+    border-color: black;
+  }
+
+
+
+  @media (max-width: 768px) {
+  .mainContacto {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    margin: 0;
+    padding: 0 10px;
+  }
+
+  .izquierdaC {
+    width: 100%;
+    height: 200px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .izquierdaC img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .derechaC {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 20px;
+    font-size: 15px;
+  }
+
+  .derechaC h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .derechaC p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: justify;
+  }
+
+  .derechaC input {
+    width: 100%;
+    height: 80px;
+    font-size: 14px;
+  }
+
+  .botones {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .derechaC button {
+    width: 100%;
+    margin-right: 0;
+    font-size: 16px;
+    padding: 10px;
+  }
+}
